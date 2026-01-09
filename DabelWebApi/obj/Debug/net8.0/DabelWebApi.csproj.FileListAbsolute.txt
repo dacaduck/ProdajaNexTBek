@@ -1,0 +1,750 @@
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.Development.json
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.json
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.runtime.json
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.endpoints.json
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\OFL.txt
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.exe
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.deps.json
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.runtimeconfig.json
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.pdb
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Core.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Identity.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Dapper.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Docnet.Core.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Ghostscript.NET.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfiumViewer.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.BarCodes.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Charting.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Quality.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Shared.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Snippets.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.System.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharpCore.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\QuestPDF.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\RBush.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Scrutor.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SkiaSharp.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.ClientModel.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Abstractions.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Memory.Data.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.Wrappers.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Testably.Abstractions.FileSystem.Interface.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\nl\PdfiumViewer.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\PdfSharpCore.resources.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\pdfium.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\pdfium.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\pdfium.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\pdfium.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\pdfium.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\pdfium.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\LICENSE
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\pdfium.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libcrypto.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libjpeg.so.8
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libqpdf.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libcrypto.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libjpeg.so.8
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libqpdf.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libcrypto.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libjpeg.so.8
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libqpdf.so
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libcrypto.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libjpeg.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libqpdf.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libcrypto.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libjpeg.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libqpdf.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\QuestPdfSkia.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libstdc++-6.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libwinpthread-1.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\qpdf.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\QuestPdfSkia.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libstdc++-6.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libwinpthread-1.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\qpdf.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx\native\libSkiaSharp.dylib
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libSkiaSharp.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libSkiaSharp.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.AssemblyReference.cache
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfoInputs.cache
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfo.cs
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.CoreCompileInputs.cache
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cs
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cache
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\scopedcss\bundle\DabelWebApi.styles.css
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.development.json
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWeb.BDFB1273.Up2Date
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.dll
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\refint\DabelWebApi.dll
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.pdb
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.genruntimeconfig.cache
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\ref\DabelWebApi.dll
+D:\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\OFL.txt
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.runtime.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.endpoints.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.exe
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.deps.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.runtimeconfig.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.pdb
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.Parser.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Dapper.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Docnet.Core.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Ghostscript.NET.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfiumViewer.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.BarCodes.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Charting.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Quality.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Shared.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Snippets.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.System.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharpCore.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\QuestPDF.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\RBush.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Scrutor.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SkiaSharp.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Abstractions.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.Wrappers.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Testably.Abstractions.FileSystem.Interface.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\nl\PdfiumViewer.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\PdfSharpCore.resources.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\pdfium.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\pdfium.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\pdfium.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\pdfium.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\pdfium.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\pdfium.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\LICENSE
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\pdfium.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libcrypto.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libjpeg.so.8
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libqpdf.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libcrypto.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libjpeg.so.8
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libcrypto.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libjpeg.so.8
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libqpdf.so
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libcrypto.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libjpeg.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libcrypto.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libjpeg.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\qpdf.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\qpdf.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\scopedcss\bundle\DabelWebApi.styles.css
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWeb.BDFB1273.Up2Date
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\refint\DabelWebApi.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.pdb
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\ref\DabelWebApi.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.Development.json
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.json
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\OFL.txt
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.runtime.json
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.endpoints.json
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.exe
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.deps.json
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.runtimeconfig.json
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.pdb
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Core.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Identity.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.Parser.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Dapper.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Docnet.Core.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ExcelNumberFormat.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Ghostscript.NET.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfiumViewer.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.BarCodes.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Charting.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Quality.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Shared.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Snippets.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.System.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharpCore.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\QuestPDF.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\RBush.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Scrutor.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.Fonts.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SkiaSharp.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.ClientModel.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Abstractions.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Packaging.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Memory.Data.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.Wrappers.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Testably.Abstractions.FileSystem.Interface.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\nl\PdfiumViewer.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\PdfSharpCore.resources.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\pdfium.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\pdfium.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\pdfium.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\pdfium.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\pdfium.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\pdfium.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\LICENSE
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\pdfium.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libcrypto.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libjpeg.so.8
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libqpdf.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libcrypto.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libjpeg.so.8
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libqpdf.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libcrypto.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libjpeg.so.8
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libqpdf.so
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libcrypto.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libjpeg.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libqpdf.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libcrypto.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libjpeg.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libqpdf.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\QuestPdfSkia.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libstdc++-6.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libwinpthread-1.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\qpdf.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\QuestPdfSkia.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libstdc++-6.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libwinpthread-1.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\qpdf.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx\native\libSkiaSharp.dylib
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\libSkiaSharp.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libSkiaSharp.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libSkiaSharp.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+E:\za dula\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.AssemblyReference.cache
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.GeneratedMSBuildEditorConfig.editorconfig
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfoInputs.cache
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfo.cs
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.CoreCompileInputs.cache
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cs
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cache
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\scopedcss\bundle\DabelWebApi.styles.css
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.development.json
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWeb.BDFB1273.Up2Date
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.dll
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\refint\DabelWebApi.dll
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.pdb
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.genruntimeconfig.cache
+E:\za dula\DabelWebApi\DabelWebApi\obj\Debug\net8.0\ref\DabelWebApi.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.endpoints.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\LatoFont\OFL.txt
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.staticwebassets.runtime.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.exe
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.deps.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.runtimeconfig.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DabelWebApi.pdb
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ClosedXML.Parser.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Dapper.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Docnet.Core.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Ghostscript.NET.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfiumViewer.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.BarCodes.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Charting.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Cryptography.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Quality.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Shared.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.Snippets.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.System.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.WPFonts.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharp.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\PdfSharpCore.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\QuestPDF.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\RBush.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Scrutor.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ICSharpCode.SharpZipLib.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\SkiaSharp.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Abstractions.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\TestableIO.System.IO.Abstractions.Wrappers.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\Testably.Abstractions.FileSystem.Interface.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\nl\PdfiumViewer.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\de\PdfSharpCore.resources.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm\native\pdfium.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\pdfium.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux\native\pdfium.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\pdfium.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\pdfium.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\pdfium.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\LICENSE
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\pdfium.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libQuestPdfSkia.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libcrypto.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libjpeg.so.8
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-arm64\native\libqpdf.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libQuestPdfSkia.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libcrypto.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libjpeg.so.8
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libqpdf.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libQuestPdfSkia.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libcrypto.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libjpeg.so.8
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\linux-x64\native\libqpdf.so
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libQuestPdfSkia.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libcrypto.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libjpeg.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-arm64\native\libqpdf.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libQuestPdfSkia.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libcrypto.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libjpeg.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx-x64\native\libqpdf.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\QuestPdfSkia.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libgcc_s_seh-1.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libstdc++-6.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libwinpthread-1.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\qpdf.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\QuestPdfSkia.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libgcc_s_dw2-1.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libstdc++-6.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libwinpthread-1.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\qpdf.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.AssemblyReference.cache
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfoInputs.cache
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.AssemblyInfo.cs
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.csproj.CoreCompileInputs.cache
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\scopedcss\bundle\DabelWebApi.styles.css
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWeb.BDFB1273.Up2Date
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\refint\DabelWebApi.dll
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.pdb
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.genruntimeconfig.cache
+C:\Users\Dusan\Desktop\DabelWebApi\DabelWebApi\obj\Debug\net8.0\ref\DabelWebApi.dll
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\bin\Debug\net8.0\appsettings.Production.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\swae.build.ex.cache

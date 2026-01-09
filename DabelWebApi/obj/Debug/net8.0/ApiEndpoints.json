@@ -1,0 +1,927 @@
+[
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "GetArtikalAtributi",
+    "RelativePath": "api/Artikal/ArtikalAtributi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kategorija",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "podkategorija",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "ArtikalDatumKupovine",
+    "RelativePath": "api/Artikal/ArtikalDatumKupovine",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArtikla",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajArtikalCene",
+    "RelativePath": "api/Artikal/DajArtikalCene",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "grupa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "podgrupa",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajArtikalId",
+    "RelativePath": "api/Artikal/DajArtikalPoId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ids",
+        "Type": "System.Collections.Generic.List\u00601[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajArtikleSaPaginacijom",
+    "RelativePath": "api/Artikal/DajArtikleSaPaginacijom",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "naziv",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "JM",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Kategorija",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "PodKategorija",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Materijal",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Pakovanje",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "RobnaMarka",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Upotreba",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Boja",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Model",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sortKey",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sortOrder",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "minCena",
+        "Type": "System.Nullable\u00601[[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "maxCena",
+        "Type": "System.Nullable\u00601[[System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajFilterArtikle",
+    "RelativePath": "api/Artikal/DajFilterArtikle",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "batchSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "lastId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "naziv",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Kategorija",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "PodKategorija",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "jedinicaMere",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Materijal",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Model",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Pakovanje",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "RobnaMarka",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Upotreba",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Boja",
+        "Type": "System.String[]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajNajprodavanije",
+    "RelativePath": "api/Artikal/DajNajprodavanije",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajSveID",
+    "RelativePath": "api/Artikal/DajSveId-jeve",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "DajTest",
+    "RelativePath": "api/Artikal/DajTest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "NovopristigliArtikli",
+    "RelativePath": "api/Artikal/NovopristigliArtikli",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "PartnerAkcije",
+    "RelativePath": "api/Artikal/PartnerAkcije",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "PristizanjeArtikla",
+    "RelativePath": "api/Artikal/PristizanjeArtikla",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idArtikla",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "ProveriValidnost",
+    "RelativePath": "api/Artikal/ProveriValidnost",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DabelWebApi.DTO.ProveraValidnostiDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.ArtikalController",
+    "Method": "Test",
+    "RelativePath": "api/Artikal/Test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "naziv",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "JM",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Kategorija",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "PodKategorija",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Materijal",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Pakovanje",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "RobnaMarka",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Upotreba",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Boja",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Model",
+        "Type": "System.String[]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sortKey",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sortOrder",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.AuthController",
+    "Method": "LoginPodaci",
+    "RelativePath": "api/Auth/LoginPodaci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DabelWebApi.DTO.LoginPodaci",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.AuthController",
+    "Method": "Options",
+    "RelativePath": "api/Auth/LoginPodaci",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.DokumentController",
+    "Method": "DajDokumentePoPartneru",
+    "RelativePath": "api/Dokument/DajDokumentePoPartneru",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.DokumentController",
+    "Method": "DajDokumentPoBroju",
+    "RelativePath": "api/Dokument/DajDokumentPoBroju",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "brojDokumenta",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.DokumentController",
+    "Method": "DajRezervacije",
+    "RelativePath": "api/Dokument/DajRezervacije",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.DokumentController",
+    "Method": "OpozoviDokument",
+    "RelativePath": "api/Dokument/OpozoviDokument",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "zahtev",
+        "Type": "DabelWebApi.DTO.OpozivDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.DokumentController",
+    "Method": "PosaljiDokumenteNaDabelAsync",
+    "RelativePath": "api/Dokument/PosaljiDokumenteNaDabelAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.DokumentController",
+    "Method": "UpisiDokumentAsync",
+    "RelativePath": "api/Dokument/UpisiDokument",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dokument",
+        "Type": "DabelWebApi.DTO.DokumentDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "DajPartnere",
+    "RelativePath": "api/Partner/DajPartnere",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "DajPartnerKorisnike",
+    "RelativePath": "api/Partner/DajPartnerKorisnike",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Partner",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "DajUplatePartnera",
+    "RelativePath": "api/Partner/DajUplatePartnera",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "KreirajKorisnika",
+    "RelativePath": "api/Partner/KreirajKorisnika",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kreirajKorisnika",
+        "Type": "DabelWebApi.DTO.KreirajKorisnikaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "ObrisiKorisnika",
+    "RelativePath": "api/Partner/ObrisiKorisnika",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "KorisnickoIme",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "ToggleOmiljeniArtikal",
+    "RelativePath": "api/Partner/OmiljeniArtikal/Toggle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DabelWebApi.DTO.POA",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "POA",
+    "RelativePath": "api/Partner/POA",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPartnera",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "PosaljiLinkZaAktivaciju",
+    "RelativePath": "api/Partner/PosaljiLinkZaAktivaciju",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DabelWebApi.DTO.EmailZaAktivacijuDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "PosaljiPoruku",
+    "RelativePath": "api/Partner/PosaljiPoruku",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DabelWebApi.DTO.KontaktPorukaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "PostaviLozinku",
+    "RelativePath": "api/Partner/PostaviLozinku",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DabelWebApi.DTO.PostaviLozinkuDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "PromenaLozinke",
+    "RelativePath": "api/Partner/PromenaLozinke",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DabelWebApi.DTO.PromenaLozinkeDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.PartnerController",
+    "Method": "PromeniPodkorisnika",
+    "RelativePath": "api/Partner/PromeniPodkorisnika",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "korisnikDTO",
+        "Type": "DabelWebApi.DTO.PromenaPodatakaKorisnikaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "DajDozvole",
+    "RelativePath": "api/Web/DajDozvole",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "DajDozvoleKorisnika",
+    "RelativePath": "api/Web/DajDozvoleKorisnika",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idDozvole",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "DajSveKataloge",
+    "RelativePath": "api/Web/DajSveKataloge",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "GetKategorijeNavigacija",
+    "RelativePath": "api/Web/KategorijeNavigacija",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "PreuzmiCenovnik",
+    "RelativePath": "api/Web/PreuzmiCenovnik",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "UpdateDozvole",
+    "RelativePath": "api/Web/UpdateDozvole",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idKorisnika",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "dozvoleZaToggle",
+        "Type": "System.Collections.Generic.List\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "UpisParametra",
+    "RelativePath": "api/Web/UpisParametra",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "parametar",
+        "Type": "DabelWebApi.DTO.WEBParametrizacijaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "VratiLozinku",
+    "RelativePath": "api/Web/VratiLozinku",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.WebController",
+    "Method": "WEBParametrizacija",
+    "RelativePath": "api/Web/WEBParametrizacija",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DabelWebApi.Controllers.Sinhronizacija.DokumentSync",
+    "Method": "DajDokumentaAsync",
+    "RelativePath": "DajDokumentaAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
