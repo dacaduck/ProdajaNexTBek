@@ -748,3 +748,4 @@ C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\rjs
 C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
 C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Lenovo\Desktop\bit\b2b\bek\DabelWebApi\DabelWebApi\obj\Debug\net8.0\DabelWebApi.sourcelink.json

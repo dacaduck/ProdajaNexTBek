@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DabelWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5587098653092e81000530d31f678f102c798cae")]
 [assembly: System.Reflection.AssemblyProductAttribute("DabelWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DabelWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

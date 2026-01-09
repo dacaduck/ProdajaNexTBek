@@ -13,6 +13,6 @@ namespace DabelWebApi.Services
         public List<Artikal> DajArtikal(List<string> lista = null) {
             return null;
         }
-        public List<string> DajAsortiman()
+        //public List<string> DajAsortiman()
     }
 }

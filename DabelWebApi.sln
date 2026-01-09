@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DabelWebApi", "DabelWebApi\DabelWebApi.csproj", "{B1CE9D85-8B03-4590-9FB8-E32500067CF8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1CE9D85-8B03-4590-9FB8-E32500067CF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1CE9D85-8B03-4590-9FB8-E32500067CF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1CE9D85-8B03-4590-9FB8-E32500067CF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1CE9D85-8B03-4590-9FB8-E32500067CF8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBD8D193-6186-4D7D-8787-19F7DC56C7BF}
+	EndGlobalSection
+EndGlobal
