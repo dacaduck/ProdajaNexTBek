@@ -1,5 +1,5 @@
 ﻿using ClosedXML.Excel;
-using DabelWebApi.DTO;
+using DabelWebApi.Core.DTO;
 using DabelWebApi.Services;
 using DocumentFormat.OpenXml.Drawing.Charts;
 using Microsoft.AspNetCore.Authorization;
@@ -34,42 +34,7 @@ namespace DabelWebApi.Controllers
             _httpClient = httpClient;
         }
 
-        //[HttpPost("UploadKatalog")]
-        //public async Task<IActionResult> UploadKatalog([FromForm] IFormFile katalog)
-        //{
-        //    if (katalog == null)
-        //        return BadRequest("Fajl nije prosleđen.");
-
-        //    try
-        //    {
-        //        var (pdfPath, thumbnailPath) = await _katalogService.SaveKatalogAsync(katalog);
-
-        //        using var conn = new SqlConnection(_configuration.GetConnectionString("DefaultConnection"));
-        //        await conn.OpenAsync();
-
-        //        var query = @"INSERT INTO Katalozi (Naziv, Putanja, ThumbnailPutanja, DatumDodavanja) VALUES (@Naziv, @Putanja, @ThumbnailPutanja, @DatumDodavanja)";
-
-        //        using var cmd = new SqlCommand(query, conn);
-        //        cmd.Parameters.AddWithValue("@Naziv", katalog.FileName);
-        //        cmd.Parameters.AddWithValue("@Putanja", pdfPath);
-        //        cmd.Parameters.AddWithValue("@ThumbnailPutanja", thumbnailPath);
-        //        cmd.Parameters.AddWithValue("@DatumDodavanja", DateTime.UtcNow);
-
-        //        await cmd.ExecuteNonQueryAsync();
-
-        //        return Ok(new
-        //        {
-        //            Message = "Katalog uspešno sačuvan.",
-        //            PdfPath = pdfPath,
-        //            ThumbnailPath = thumbnailPath
-        //        });
-        //    }
-        //    catch (Exception ex)
-        //    {
-        //        return StatusCode(500, "Greška pri uploadu: " + ex.Message);
-        //    }
-        //}
-
+        
         [HttpGet("KategorijeNavigacija")]
         public IActionResult GetKategorijeNavigacija()
         {

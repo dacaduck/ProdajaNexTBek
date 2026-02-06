@@ -1,9 +1,9 @@
-﻿using DabelWebApi.DTO;
-using Microsoft.Data.SqlClient;
+﻿using Microsoft.Data.SqlClient;
 using System;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Collections.Generic;
+using DabelWebApi.Core.DTO;
 
 namespace DabelWebApi.Services
 {

@@ -1,5 +1,4 @@
-﻿using DabelWebApi.DTO;
-using DabelWebApi.DTO.SyncDTO;
+﻿using DabelWebApi.Core.DTO;
 using DabelWebApi.Services;
 using Ghostscript.NET;
 using Microsoft.AspNetCore.Mvc;
@@ -224,7 +223,6 @@ namespace DabelWebApi.Controllers
                     cmd.Parameters.AddWithValue("@Status", 0); // Status '0' znaci da je dokument u obradi
                     cmd.Parameters.AddWithValue("@Dostava", dokument.Dostava);
                     cmd.Parameters.AddWithValue("@Valuta", dokument.Valuta);
-
                     brojDokumenta = (int)cmd.ExecuteScalar();
                 }
 

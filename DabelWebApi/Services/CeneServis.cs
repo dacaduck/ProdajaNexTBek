@@ -4,8 +4,7 @@ using System.ComponentModel;
 using System.Linq;
 using System.Security.Authentication.ExtendedProtection;
 using System.Threading.Tasks;
-using DabelWebApi.DTO;
-using DabelWebApi.DTO.SyncDTO;
+using DabelWebApi.Core.DTO;
 using DocumentFormat.OpenXml.Office2010.ExcelAc;
 using DocumentFormat.OpenXml.Wordprocessing;
 using Microsoft.Data.SqlClient;
@@ -16,6 +15,8 @@ namespace DabelWebApi.Services
     public interface ICeneServis
     {
         public Task<List<Cena>> DajCenuAsync(string idPartnera, List<string> artikalLista);
+        public Task<List<Cena>> DajNaAkcijiAsync(string idPartnera, List<string> artikalLista);
+        
     }
     public class CeneServis : ICeneServis
     {
@@ -27,7 +28,7 @@ namespace DabelWebApi.Services
         public async Task<List<Cena>> DajCenuAsync(string idPartnera, List<string> artikalLista)
         {
             List<Cena> cene = new List<Cena>();
-            string drzava = (string)await DajStringIzTabelePoVrPolja("Partner", "Drzava", $"idPartnera = {idPartnera}");
+            string drzava = (string)await DajStringIzTabelePoVrPolja("Partner", "Drzava", $"idPartnera = '{idPartnera}'");
             string valuta = (string)await DajStringIzTabelePoVrPolja("Valute", "valuta", $"zemlja = '{drzava}'");
             List<CenaKolicina> osnovneCene = await DajOsnovnuCenu(drzava, artikalLista);
             foreach (var osnovnaCena in osnovneCene)
@@ -192,5 +193,18 @@ namespace DabelWebApi.Services
             return vrednost;
         }
 
+        public async Task<List<Cena>> DajNaAkcijiAsync(string idPartnera, List<string> artikalLista)
+        {
+            List<Cena> cene = await DajCenuAsync(idPartnera, artikalLista);
+            List<Cena> akcijskeCene = new List<Cena>();
+            foreach(var cena in cene)
+            {
+                if(cena.AkcijskaCena != 0)
+                {
+                    akcijskeCene.Add(cena);
+                }
+            }
+            return akcijskeCene;
+        }
     }
 }

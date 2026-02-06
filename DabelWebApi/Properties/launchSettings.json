@@ -14,10 +14,10 @@
       "dotnetRunMessages": true,
       "launchBrowser": true,
       "launchUrl": "swagger",
-      "applicationUrl": "http://localhost:7235;http://10.0.0.30:7235",
+      "applicationUrl": "http://localhost:7235;http://10.0.0.34:7235",
       //"applicationUrl": "http://localhost:7235;http://10.0.0.38:7235;http://172.20.10.5:7235",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
+        "ASPNETCORE_ENVIRONMENT": "Production"
       }
     },
     "https": {

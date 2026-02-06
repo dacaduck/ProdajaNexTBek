@@ -1,4 +1,4 @@
-﻿using DabelWebApi.DTO;
+﻿using DabelWebApi.Core.DTO;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Data.SqlClient;
 using Microsoft.IdentityModel.Tokens;

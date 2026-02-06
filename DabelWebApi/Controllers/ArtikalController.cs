@@ -1,10 +1,13 @@
-﻿using DabelWebApi.DTO;
+﻿using System.Data;
+using System.Dynamic;
+using System.Text.RegularExpressions;
+using DabelWebApi.Core.DTO;
+using DabelWebApi.Core.DTO.NoviModeli;
 using DabelWebApi.Services;
+using DocumentFormat.OpenXml.EMMA;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Data.SqlClient;
 using Microsoft.Extensions.Caching.Memory;
-using System.Data;
-using System.Text.RegularExpressions;
 
 namespace DabelWebApi.Controllers
 {
@@ -15,12 +18,14 @@ namespace DabelWebApi.Controllers
         private readonly IConfiguration _configuration;
         private readonly IMemoryCache _memoryCache;
         private readonly ICeneServis _cenaService;
-        public ArtikalController(IConfiguration configuration, IMemoryCache memoryCache, ICeneServis cenaService)
+        private readonly IPartnerServis _partnerServis;
+        public ArtikalController(IConfiguration configuration, IMemoryCache memoryCache, ICeneServis cenaService, IPartnerServis partnerServis)
         {
             _cenaService = cenaService;
             _configuration = configuration;
             _memoryCache = memoryCache;
             _cenaService = cenaService;
+            _partnerServis = partnerServis;
         }
 
         // Sluzi da mapira atribute da budu u formatu koji je laksi za prikaz
@@ -45,25 +50,21 @@ namespace DabelWebApi.Controllers
         {
             string konekcija = _configuration.GetConnectionString("DefaultConnection");
 
+            //List<string> asortman = await _partnerServis.DajAsortiman(idPartnera);
+
+            List<string> asortimanNovopristiglo = new List<string>();
             using (SqlConnection conn = new SqlConnection(konekcija))
             {
                 conn.Open();
 
                 string query = @"
-                    SELECT NovopristigliArtikli.Artikal AS idArtikla, NovopristigliArtikli.Kolicina, NovopristigliArtikli.Datum, 
-                           Artikal.Naziv, Artikal.JM, Artikal.KolZaIzdavanje, ArtikalCena.Cena, ArtikalAtribut.ImeAtributa, 
-                           ArtikalAtribut.Vrednost 
-                    FROM NovopristigliArtikli 
-                    LEFT JOIN PartnerAsortiman ON NovopristigliArtikli.Artikal = PartnerAsortiman.artikal 
-                    LEFT JOIN Artikal ON NovopristigliArtikli.Artikal = Artikal.IdArtikla
-                    LEFT JOIN ArtikalCena ON artikal.IdArtikla = ArtikalCena.IdArtikla
-                    LEFT JOIN ArtikalAtribut ON artikal.IdArtikla = ArtikalAtribut.IdArtikla
-                    WHERE PartnerAsortiman.partner = @idPartnera
+                    select aso.artikal from PartnerAsortiman aso 
+                    inner join NovopristigliArtikli npa on aso.artikal = npa.Artikal 
+                    where aso.partner = @Partner  and npa.Datum >= DATEADD(day,-7,current_timestamp)
                     ";
-
                 using (SqlCommand cmd = new SqlCommand(query, conn))
                 {
-                    cmd.Parameters.AddWithValue("@idPartnera", idPartnera);
+                    cmd.Parameters.AddWithValue("@Partner", idPartnera);
 
                     using (SqlDataReader reader = cmd.ExecuteReader())
                     {
@@ -71,93 +72,129 @@ namespace DabelWebApi.Controllers
 
                         while (reader.Read())
                         {
-                            var idArtikla = reader["idArtikla"].ToString();
-
-                            // Ako artikal već postoji, dodaj cene i atribute
-                            if (!artikliMap.TryGetValue(idArtikla, out var artikal))
-                            {
-                                // Ako artikal nije u mapiranju, kreiraj novi artikal
-                                artikal = new NovopristigliArtikliDTO
-                                {
-                                    Artikal = idArtikla,
-                                    Kolicina = reader["Kolicina"].ToString(),
-                                    
-                                    Datum = reader.GetDateTime(reader.GetOrdinal("Datum")),
-                                    Naziv = reader["Naziv"]?.ToString(),
-                                    KolZaIzdavanje = reader.GetInt32(reader.GetOrdinal("KolZaIzdavanje")),
-                                    JM = reader["JM"].ToString(),
-                                    ArtikalCene = new List<CeneDTO>(),
-                                    ArtikalAtributi = new List<ArtikalAtributDTO>()
-                                };
-
-                                // Dodaj artikal u mapu
-                                artikliMap[idArtikla] = artikal;
-                            }
-
-                            // Dodaj cenu ako još nije dodata
-                            if (reader["Cena"] != DBNull.Value)
-                            {
-                                var cena = reader.GetDouble(reader.GetOrdinal("Cena"));
-                                // Proveravamo da li je cena već dodata
-                                if (!artikal.ArtikalCene.Any(c => c.Cena == cena))
-                                {
-                                    artikal.ArtikalCene.Add(new CeneDTO
-                                    {
-                                        Cena = cena
-                                    });
-                                }
-                            }
-
-                            // Dodaj atribute ako još nisu dodati
-                            if (reader["ImeAtributa"] != DBNull.Value)
-                            {
-                                var imeAtributa = OcistiAtribut(reader["ImeAtributa"].ToString());
-                                if (atributMapiranje.ContainsKey(imeAtributa))
-                                {
-                                    imeAtributa = atributMapiranje[imeAtributa];
-                                }
-
-                                // Proveravamo da li je atribut već dodat
-                                if (!artikal.ArtikalAtributi.Any(a => a.ImeAtributa == imeAtributa && a.Vrednost == reader["Vrednost"].ToString()))
-                                {
-                                    artikal.ArtikalAtributi.Add(new ArtikalAtributDTO
-                                    {
-                                        ImeAtributa = imeAtributa,
-                                        Vrednost = reader["Vrednost"].ToString()
-                                    });
-                                }
-                            }
+                            asortimanNovopristiglo.Add(reader["artikal"].ToString());
                         }
-
-                        List<KeyValuePair<string,NovopristigliArtikliDTO>> listaArtikalaHes  =  artikliMap.ToList();
-                        List<string> listaArtikala = new List<string>();
-                        listaArtikalaHes.ForEach(a => { listaArtikala.Add(a.Key); });
-
-                        List<Cena> listaCena =   await _cenaService.DajCenuAsync(idPartnera, listaArtikala);
-                        foreach(var cena in listaCena)
-                        {
-                            CeneDTO novopristigaoCena =  artikliMap[cena.idArtikla].ArtikalCene.Find(a=>a.Id == cena.idArtikla);
-                            novopristigaoCena.Cena = cena.OsnovnaCena;
-                            novopristigaoCena.Akcija.Cena = cena.AkcijskaCena;
-                            novopristigaoCena.Akcija.Kolicina = (int)cena.Kolicina;
-                            novopristigaoCena.Akcija.RegularnaCena = cena.OsnovnaCena;
-                            novopristigaoCena.Akcija.DatumDo = DateTime.Now.AddDays(5);
-                            novopristigaoCena.Akcija.DatumOd = DateTime.Now;
-
-                        }
-
-
-                        var result = new
-                        {
-                            artikli = artikliMap.Values.ToList(),
-                            totalCount = artikliMap.Count
-                        };
-
-                        return Ok(result);
                     }
                 }
             }
+            List<Cena> cene = await _cenaService.DajCenuAsync(idPartnera, asortimanNovopristiglo);
+                
+
+            List<ArtikalDTO> artikli = await DajArtikle(asortimanNovopristiglo);
+            List<ArtikalDTO> artikliKonacno = new List<ArtikalDTO>();
+            foreach (var artikal in artikli)
+            {
+                Cena cenaZaArtikal = cene.Find(c => c.idArtikla == artikal.IdArtikla);
+                if (cenaZaArtikal != null)
+                {
+                    CeneDTO cenaDTO = new CeneDTO()
+                    {
+                        IdArtikla = artikal.IdArtikla,
+                        Cena = cenaZaArtikal.OsnovnaCena,
+                        Akcija = new AkcijeDTO()
+                        {
+                            IdArtikla = artikal.IdArtikla,
+                            Cena = cenaZaArtikal.AkcijskaCena,
+                            Kolicina = (int)cenaZaArtikal.Kolicina,
+                            DatumOd = DateTime.Now,
+                            DatumDo = DateTime.Now.AddDays(5)
+                        }
+                    };
+                    artikal.ArtikalCene.Add(cenaDTO);
+                    artikliKonacno.Add(artikal);
+                }
+            }
+            return Ok(artikliKonacno);
+
         }
+
+                            //var idArtikla = reader["idArtikla"].ToString();
+
+                            //// Ako artikal već postoji, dodaj cene i atribute
+                            //if (!artikliMap.TryGetValue(idArtikla, out var artikal))
+                            //{
+                            //    // Ako artikal nije u mapiranju, kreiraj novi artikal
+                            //    artikal = new NovopristigliArtikliDTO
+                            //    {
+                            //        Artikal = idArtikla,
+                            //        Kolicina = reader["Kolicina"].ToString(),
+                                    
+                            //        Datum = reader.GetDateTime(reader.GetOrdinal("Datum")),
+                            //        Naziv = reader["Naziv"]?.ToString(),
+                            //        KolZaIzdavanje = reader.GetInt32(reader.GetOrdinal("KolZaIzdavanje")),
+                            //        JM = reader["JM"].ToString(),
+                            //        ArtikalCene = new List<CeneDTO>(),
+                            //        ArtikalAtributi = new List<ArtikalAtributDTO>()
+                            //    };
+
+                            //    // Dodaj artikal u mapu
+                            //    artikliMap[idArtikla] = artikal;
+                            //}
+
+                        //// Dodaj cenu ako još nije dodata
+                        //if (reader["Cena"] != DBNull.Value)
+                        //{
+                        //    var cena = reader.GetDouble(reader.GetOrdinal("Cena"));
+                        //    // Proveravamo da li je cena već dodata
+                        //    if (!artikal.ArtikalCene.Any(c => c.Cena == cena))
+                        //    {
+                        //        artikal.ArtikalCene.Add(new CeneDTO
+                        //        {
+                        //            Cena = cena
+                        //        });
+                        //    }
+                        //}
+
+                        // Dodaj atribute ako još nisu dodati
+                        //if (reader["ImeAtributa"] != DBNull.Value)
+                        //{
+                        //    var imeAtributa = OcistiAtribut(reader["ImeAtributa"].ToString());
+                        //    if (atributMapiranje.ContainsKey(imeAtributa))
+                        //    {
+                        //        imeAtributa = atributMapiranje[imeAtributa];
+                        //    }
+
+                        //    // Proveravamo da li je atribut već dodat
+                        //    if (!artikal.ArtikalAtributi.Any(a => a.ImeAtributa == imeAtributa && a.Vrednost == reader["Vrednost"].ToString()))
+                        //    {
+                        //        artikal.ArtikalAtributi.Add(new ArtikalAtributDTO
+                        //        {
+                        //            ImeAtributa = imeAtributa,
+                        //            Vrednost = reader["Vrednost"].ToString()
+                        //        });
+                        //    }
+                        //}
+                        //}
+
+                        //List<KeyValuePair<string,NovopristigliArtikliDTO>> listaArtikalaHes  =  artikliMap.ToList();
+                        //List<string> listaArtikala = new List<string>();
+                        //listaArtikalaHes.ForEach(a => { listaArtikala.Add(a.Key); });
+
+                        //List<Cena> listaCena =   await _cenaService.DajCenuAsync(idPartnera, listaArtikala);
+                        //foreach(var cena in listaCena)
+                        //{
+                        //    CeneDTO novopristigaoCena =  artikliMap[cena.idArtikla].ArtikalCene.Find(a=>a.Id == cena.idArtikla);
+                        //    novopristigaoCena.Cena = cena.OsnovnaCena;
+                        //    novopristigaoCena.Akcija.Cena = cena.AkcijskaCena;
+                        //    novopristigaoCena.Akcija.Kolicina = (int)cena.Kolicina;
+                        //    novopristigaoCena.Akcija.RegularnaCena = cena.OsnovnaCena;
+                        //    novopristigaoCena.Akcija.DatumDo = DateTime.Now.AddDays(5);
+                        //    novopristigaoCena.Akcija.DatumOd = DateTime.Now;
+
+                    //}
+
+
+                    //var result = new
+                    //{
+                    //    artikli = artikliMap.Values.ToList(),
+                    //    totalCount = artikliMap.Count
+                    //};
+
+        //            return Ok(result);
+        //            }
+        //        }
+        //    }
+        //}
 
         [HttpGet("ArtikalDatumKupovine")]
         public IActionResult ArtikalDatumKupovine(string idPartnera, string? idArtikla)
@@ -297,11 +334,7 @@ namespace DabelWebApi.Controllers
                 }
             }
         }
-
-
-
         
-
         [HttpGet("PartnerAkcije")]
         public async Task<IActionResult> PartnerAkcije(
             [FromQuery] string idPartnera = null,
@@ -456,6 +489,72 @@ namespace DabelWebApi.Controllers
             }
         }
 
+        [HttpGet("PartnerAkcijeNovo")]
+        public async Task<IActionResult> PartnerAkcijeNovo(
+            [FromQuery] string idPartnera = null,
+            [FromQuery] string idKorisnika = null
+        )
+        {
+            if (string.IsNullOrEmpty(idPartnera) || string.IsNullOrEmpty(idKorisnika))
+            {
+                return BadRequest("idPartnera i idKorisnika su obavezni.");
+            }
+            string konekcija = _configuration.GetConnectionString("DefaultConnection");
+            dynamic korisnikInfo  = new MiniKorisnikInfo();
+            using (SqlConnection conn = new SqlConnection(konekcija))
+            {
+                conn.Open();
+                string query = "select top 1 IdKorisnika,Partner,Lokacija from LoginPodaci where IdKorisnika = @IdKorisnika ";
+                using (SqlCommand cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@IdKorisnika", idKorisnika);
+                    using (SqlDataReader reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            korisnikInfo = new MiniKorisnikInfo()
+                            {
+                                IdKorisnika = reader.GetString(reader.GetOrdinal("IdKorisnika")),
+                                Partner = reader.GetString(reader.GetOrdinal("Partner")),
+                                Lokacija = reader["Lokacija"] != DBNull.Value ? reader.GetString(reader.GetOrdinal("Lokacija")) : "",
+                            };
+                        }
+                    }
+                }
+            }
+            List<string> asortimanPartnera =  await _partnerServis.DajAsortiman(korisnikInfo.Partner, korisnikInfo.Lokacija);
+            List<Cena> cene = await _cenaService.DajNaAkcijiAsync(idPartnera, asortimanPartnera);
+            List<string> artikliNaAkciji = new List<string>();
+            foreach(var cena in cene)
+            {
+                artikliNaAkciji.Add(cena.idArtikla);
+            }
+
+            List<ArtikalDTO> artikli = await DajArtikle(artikliNaAkciji);
+            foreach(var artikal in artikli)
+            {
+                Cena cenaZaArtikal = cene.Find(c => c.idArtikla == artikal.IdArtikla);
+                if(cenaZaArtikal != null)
+                {
+                    CeneDTO cenaDTO = new CeneDTO()
+                    {
+                        IdArtikla = artikal.IdArtikla,
+                        Cena = cenaZaArtikal.OsnovnaCena,
+                        Akcija = new AkcijeDTO()
+                        {
+                            IdArtikla = artikal.IdArtikla,
+                            Cena = cenaZaArtikal.AkcijskaCena,
+                            Kolicina = (int)cenaZaArtikal.Kolicina,
+                            DatumOd = DateTime.Now,
+                            DatumDo = DateTime.Now.AddDays(5)
+                        }
+                    };
+                    artikal.ArtikalCene.Add(cenaDTO);
+                }
+            }
+            return Ok(artikli);
+        }
+
         [HttpPost("ProveriValidnost")]
         public async  Task<IActionResult> ProveriValidnost([FromBody] ProveraValidnostiDTO request)
         {
@@ -546,15 +645,44 @@ namespace DabelWebApi.Controllers
 
 
         [HttpGet("DajArtikalPoId")]
-        public async Task<IActionResult> DajArtikalId([FromQuery] List<string> ids, [FromQuery] string? idPartnera = null)
+        public async Task<IActionResult> DajArtikalId([FromQuery] List<string> ids, [FromQuery] string? idKorisnika = null)
         {
             if (ids == null || !ids.Any())
                 return BadRequest("Lista ID-ijeva je prazna");
+
+
+            
+            // Lista asortimana za partnera
+
+            //_partnerServis.DajAsortiman();
 
             string konekcija = _configuration.GetConnectionString("DefaultConnection");
             using (SqlConnection conn = new SqlConnection(konekcija))
             {
                 conn.Open();
+                //dohvati partnera po korisniku
+                string query1 = @"SELECT Partner FROM LoginPodaci WHERE IdKorisnika = @idKorisnika";
+                string idPartnera = string.Empty;
+                using (SqlCommand finKartaCMD = new SqlCommand(query1, conn))
+                {
+                    finKartaCMD.Parameters.AddWithValue("@idKorisnika", idKorisnika);
+                    idPartnera = (string)finKartaCMD.ExecuteScalar();
+                }
+                //dohvati lokaciju po korisniku
+                var rezul = new object();
+                string query2 = @"SELECT Lokacija FROM loginPodaci WHERE IdKorisnika = @idKorisnika";
+                string lokacija = string.Empty;
+                using (SqlCommand komanda = new SqlCommand(query2, conn))
+                {
+                    komanda.Parameters.AddWithValue("@idKorisnika", idKorisnika);
+                    rezul = komanda.ExecuteScalar();
+                    lokacija = DBNull.Value == rezul ? "" : (string)rezul;
+                }
+                List<string> asortiman = await _partnerServis.DajAsortiman(idPartnera, lokacija);
+
+                string pronasao = string.Empty;
+                pronasao = asortiman.Find(a=> a == ids[0]);
+                if (string.IsNullOrEmpty(pronasao)){ return BadRequest("Artikal nije u asortimanu"); }
 
                 var parametri = ids.Select((id, index) => new SqlParameter($"@id{index}", id)).ToList();
 
@@ -845,11 +973,13 @@ namespace DabelWebApi.Controllers
                 {
                     return BadRequest("Ovo polje je obavezno");
                 }
-                else
+                //dohvatam korisnika partnera
+                conditions.Add(@"LoginPodaci.partner= @idPartnera AND LoginPodaci.idKorisnika = @idKorisnika");
+                cmd.Parameters.AddWithValue("@idPartnera", idPartnera);
+                cmd.Parameters.AddWithValue("@idKorisnika", idKorisnika);
+                if (idPartnera != idKorisnika)
                 {
-                    conditions.Add(@"LoginPodaci.partner= @idPartnera AND LoginPodaci.idKorisnika = @idKorisnika");
-                    cmd.Parameters.AddWithValue("@idPartnera", idPartnera);
-                    cmd.Parameters.AddWithValue("@idKorisnika", idKorisnika);
+                    conditions.Add(@"LoginPodaci.Lokacija = PartnerAsortiman.lokacija");
                 }
 
                 if (!string.IsNullOrEmpty(naziv))
@@ -986,7 +1116,7 @@ namespace DabelWebApi.Controllers
 
                 if (conditions.Count > 0)
                 {
-                    query += " WHERE " + string.Join(" AND ", conditions);
+                    query += " where " + string.Join(" AND ", conditions);
                 }
 
                 query += " ORDER BY artikal.IdArtikla";
@@ -1141,24 +1271,142 @@ namespace DabelWebApi.Controllers
             }
         }
 
+        [HttpGet("DajArtikleSaPaginacijomNovo")]
+        public async Task<IActionResult> DajArtikleSaPaginacijomNovoAsync(string? naziv = null,
+            [FromQuery] string[]? JM = null,
+            [FromQuery] string? Kategorija = null,
+            [FromQuery] string? PodKategorija = null,
+            [FromQuery] string[]? Materijal = null,
+            [FromQuery] string[]? Pakovanje = null,
+            [FromQuery] string[]? RobnaMarka = null,
+            [FromQuery] string[]? Upotreba = null,
+            [FromQuery] string[]? Boja = null,
+            [FromQuery] string[]? Model = null,
+            string idPartnera = null,
+            string idKorisnika = null,
+            string sortKey = "naziv",
+            string sortOrder = "asc",
+            decimal? minCena = null,
+            decimal? maxCena = null)
+        {
+            if (string.IsNullOrEmpty(idPartnera) || string.IsNullOrEmpty(idKorisnika) || string.IsNullOrEmpty(Kategorija))
+            {
+                return BadRequest("idPartnera, idKorisnika i kategorija su obavezni.");
+            }
+            string konekcija = _configuration.GetConnectionString("DefaultConnection");
+            //dohvatamo podatke o korisniku
+            dynamic korisnikInfo = new MiniKorisnikInfo();
+            using (SqlConnection conn = new SqlConnection(konekcija))
+            {
+                conn.Open();
+                string query = "select top 1 IdKorisnika,Partner,Lokacija from LoginPodaci where IdKorisnika = @IdKorisnika ";
+                using (SqlCommand cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@IdKorisnika", idKorisnika);
+                    using (SqlDataReader reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            korisnikInfo = new MiniKorisnikInfo()
+                            {
+                                IdKorisnika = reader.GetString(reader.GetOrdinal("IdKorisnika")),
+                                Partner = reader.GetString(reader.GetOrdinal("Partner")),
+                                Lokacija = reader["Lokacija"] != DBNull.Value ? reader.GetString(reader.GetOrdinal("Lokacija")) : "",
+                            };
+                        }
+                    }
+                }
+            }
+            //dohvatamo asortiman partnera
+            List<string> asortimanPartnera = await _partnerServis.DajAsortiman(korisnikInfo.Partner, korisnikInfo.Lokacija);
+            //dohvatamo artikle iz kategorije
+            string uslov = string.Empty;
+            if (!string.IsNullOrEmpty(PodKategorija))
+            {
+                uslov = $" where ImeAtributa = 'Podgrupa(2)' and vrednost = '{PodKategorija}' ";
+            }
+            else 
+            {                
+                uslov = $" where ImeAtributa = 'Grupa(1)' and vrednost = '{Kategorija}' ";
+            }
 
-        [HttpGet("DajArtikleSaPaginacijom")]
-        public IActionResult DajArtikleSaPaginacijom(
-    string? naziv = null,
-    [FromQuery] string[]? JM = null,
-    [FromQuery] string[]? Kategorija = null,
-    [FromQuery] string[]? PodKategorija = null,
-    [FromQuery] string[]? Materijal = null,
-    [FromQuery] string[]? Pakovanje = null,
-    [FromQuery] string[]? RobnaMarka = null,
-    [FromQuery] string[]? Upotreba = null,
-    [FromQuery] string[]? Boja = null,
-    [FromQuery] string[]? Model = null,
-    string idPartnera = null,
-    string sortKey = "naziv",
-    string sortOrder = "asc",
-    decimal? minCena = null,
-    decimal? maxCena = null)
+            if (asortimanPartnera.Count > 0)
+            {
+                uslov += " and idArtikla in ( ";
+                foreach (var artikalId in asortimanPartnera)
+                {
+                    uslov += $" '{artikalId}' ,";
+                }
+                uslov = uslov.Substring(0, uslov.Length - 1);
+                uslov += ")";
+            }
+            
+            List<string> artikliIds = new List<string>();
+            using (SqlConnection conn = new SqlConnection(konekcija))
+            {
+                conn.Open();
+                string query = "select IdArtikla from ArtikalAtribut  ";
+                query += uslov;
+                using (SqlCommand cmd = new SqlCommand(query, conn))
+                {
+                    using (SqlDataReader reader = cmd.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            artikliIds.Add(reader["IdArtikla"].ToString());
+                        }
+                    }
+                }
+            }
+            List<Cena> cene = await _cenaService.DajCenuAsync(idPartnera, artikliIds);
+            List<string> artikliNaAkciji = new List<string>();
+            foreach (var cena in cene)
+            {
+                artikliNaAkciji.Add(cena.idArtikla);
+            }
+
+            List<ArtikalDTO> artikli = await DajArtikle(artikliNaAkciji);
+            foreach (var artikal in artikli)
+            {
+                Cena cenaZaArtikal = cene.Find(c => c.idArtikla == artikal.IdArtikla);
+                if (cenaZaArtikal != null)
+                {
+                    CeneDTO cenaDTO = new CeneDTO()
+                    {
+                        IdArtikla = artikal.IdArtikla,
+                        Cena = cenaZaArtikal.OsnovnaCena,
+                        Akcija = new AkcijeDTO()
+                        {
+                            IdArtikla = artikal.IdArtikla,
+                            Cena = cenaZaArtikal.AkcijskaCena,
+                            Kolicina = (int)cenaZaArtikal.Kolicina,
+                            DatumOd = DateTime.Now,
+                            DatumDo = DateTime.Now.AddDays(5)
+                        }
+                    };
+                    artikal.ArtikalCene.Add(cenaDTO);
+                }
+            }
+            return Ok(artikli);
+        }
+       [HttpGet("DajArtikleSaPaginacijom")]
+        public async Task<IActionResult> DajArtikleSaPaginacijomAsync(
+            string? naziv = null,
+            [FromQuery] string[]? JM = null,
+            [FromQuery] string[]? Kategorija = null,
+            [FromQuery] string[]? PodKategorija = null,
+            [FromQuery] string[]? Materijal = null,
+            [FromQuery] string[]? Pakovanje = null,
+            [FromQuery] string[]? RobnaMarka = null,
+            [FromQuery] string[]? Upotreba = null,
+            [FromQuery] string[]? Boja = null,
+            [FromQuery] string[]? Model = null,
+            string idPartnera = null,
+            string idKorisnika = null,
+            string sortKey = "naziv",
+            string sortOrder = "asc",
+            decimal? minCena = null,
+            decimal? maxCena = null)
         {
             // Validation checks
             if (string.IsNullOrEmpty(idPartnera))
@@ -1172,6 +1420,8 @@ namespace DabelWebApi.Controllers
             {
                 sortColumn = "ac.Cena";
             }
+            var artikliMap2 = new Dictionary<string, ArtikalDTO>();
+
 
             string sortDirection = sortOrder.ToLower() == "desc" ? "DESC" : "ASC";
 
@@ -1179,59 +1429,59 @@ namespace DabelWebApi.Controllers
 
             // Count query (sada samo za prebrojavanje, ali nije potrebna za paginaciju)
             string countQuery = $@"
-SELECT COUNT(DISTINCT art.IdArtikla)
-FROM artikal art
-LEFT JOIN ArtikalAtribut aa ON art.IdArtikla = aa.IdArtikla
-LEFT JOIN ArtikalCena ac ON art.IdArtikla = ac.IdArtikla
-WHERE art.IdArtikla IN (
-    SELECT DISTINCT Artikal 
-    FROM PartnerAsortiman 
-    WHERE partner = @idPartnera
-)
-{BuildFilterCondition("Kategorija", Kategorija, "Grupa")}
-{BuildFilterCondition("Model", Model, "Model")}
-{BuildFilterCondition("PodKategorija", PodKategorija, "Podgrupa")}
-{BuildFilterCondition("Materijal", Materijal, "Materijal")}
-{BuildFilterCondition("Pakovanje", Pakovanje, "Pakovanje")}
-{BuildFilterCondition("RobnaMarka", RobnaMarka, "RobnaMarka")}
-{BuildFilterCondition("Upotreba", Upotreba, "Upotreba")}
-{BuildFilterCondition("Boja", Boja, "Zavr.obr-boja")}
-{BuildPriceRangeCondition(minCena, maxCena)} -- Dodajemo uslov za cenu
-";
+                SELECT COUNT(DISTINCT art.IdArtikla)
+                FROM artikal art
+                LEFT JOIN ArtikalAtribut aa ON art.IdArtikla = aa.IdArtikla
+                LEFT JOIN ArtikalCena ac ON art.IdArtikla = ac.IdArtikla
+                WHERE art.IdArtikla IN (
+                    SELECT DISTINCT Artikal 
+                    FROM PartnerAsortiman 
+                    WHERE partner = @idPartnera
+                )
+                {BuildFilterCondition("Kategorija", Kategorija, "Grupa")}
+                {BuildFilterCondition("Model", Model, "Model")}
+                {BuildFilterCondition("PodKategorija", PodKategorija, "Podgrupa")}
+                {BuildFilterCondition("Materijal", Materijal, "Materijal")}
+                {BuildFilterCondition("Pakovanje", Pakovanje, "Pakovanje")}
+                {BuildFilterCondition("RobnaMarka", RobnaMarka, "RobnaMarka")}
+                {BuildFilterCondition("Upotreba", Upotreba, "Upotreba")}
+                {BuildFilterCondition("Boja", Boja, "Zavr.obr-boja")}
+                {BuildPriceRangeCondition(minCena, maxCena)} -- Dodajemo uslov za cenu
+                ";
 
             // Main query
             string query = $@"
-SELECT art.*, ars.Kolicina, ac.Cena,
-    CASE 
-        WHEN CHARINDEX('(', aa.ImeAtributa) > 0 
-            THEN LEFT(aa.ImeAtributa, CHARINDEX('(', aa.ImeAtributa) - 1)
-        ELSE aa.ImeAtributa
-    END AS ImeAtributa,
-    aa.Vrednost
-FROM artikal art
-LEFT JOIN ArtikalCena ac ON art.IdArtikla = ac.IdArtikla
-LEFT JOIN ArtikalAtribut aa ON art.IdArtikla = aa.IdArtikla
-    AND aa.ImeAtributa IN (
-        'Grupa(1)', 'Podgrupa(2)', 'Materijal(5)', 'Model(4)', 
-        'Pakovanje(10)', 'Robna Marka(7)', 'Upotreba(9)', 'Zavr.obr-boja(6)'
-    )
-LEFT JOIN ArtikalSkladiste ars ON art.IdArtikla = ars.IdArtikla
-WHERE art.IdArtikla IN (
-    SELECT DISTINCT Artikal 
-    FROM PartnerAsortiman 
-    WHERE partner = @idPartnera
-)
-{BuildFilterCondition("Kategorija", Kategorija, "Grupa")}
-{BuildFilterCondition("Model", Model, "Model")}
-{BuildFilterCondition("PodKategorija", PodKategorija, "Podgrupa")}
-{BuildFilterCondition("Materijal", Materijal, "Materijal")}
-{BuildFilterCondition("Pakovanje", Pakovanje, "Pakovanje")}
-{BuildFilterCondition("RobnaMarka", RobnaMarka, "RobnaMarka")}
-{BuildFilterCondition("Upotreba", Upotreba, "Upotreba")}
-{BuildFilterCondition("Boja", Boja, "Zavr.obr-boja")}
-{BuildPriceRangeCondition(minCena, maxCena)} -- Dodajemo uslov za cenu
-ORDER BY {sortColumn} {sortDirection}
-";
+                SELECT art.*, ars.Kolicina, ac.Cena,
+                    CASE 
+                        WHEN CHARINDEX('(', aa.ImeAtributa) > 0 
+                            THEN LEFT(aa.ImeAtributa, CHARINDEX('(', aa.ImeAtributa) - 1)
+                        ELSE aa.ImeAtributa
+                    END AS ImeAtributa,
+                    aa.Vrednost
+                FROM artikal art
+                LEFT JOIN ArtikalCena ac ON art.IdArtikla = ac.IdArtikla
+                LEFT JOIN ArtikalAtribut aa ON art.IdArtikla = aa.IdArtikla
+                    AND aa.ImeAtributa IN (
+                        'Grupa(1)', 'Podgrupa(2)', 'Materijal(5)', 'Model(4)', 
+                        'Pakovanje(10)', 'Robna Marka(7)', 'Upotreba(9)', 'Zavr.obr-boja(6)'
+                    )
+                LEFT JOIN ArtikalSkladiste ars ON art.IdArtikla = ars.IdArtikla
+                WHERE art.IdArtikla IN (
+                    SELECT DISTINCT Artikal 
+                    FROM PartnerAsortiman 
+                    WHERE partner = @idPartnera
+                )
+                {BuildFilterCondition("Kategorija", Kategorija, "Grupa")}
+                {BuildFilterCondition("Model", Model, "Model")}
+                {BuildFilterCondition("PodKategorija", PodKategorija, "Podgrupa")}
+                {BuildFilterCondition("Materijal", Materijal, "Materijal")}
+                {BuildFilterCondition("Pakovanje", Pakovanje, "Pakovanje")}
+                {BuildFilterCondition("RobnaMarka", RobnaMarka, "RobnaMarka")}
+                {BuildFilterCondition("Upotreba", Upotreba, "Upotreba")}
+                {BuildFilterCondition("Boja", Boja, "Zavr.obr-boja")}
+                {BuildPriceRangeCondition(minCena, maxCena)} -- Dodajemo uslov za cenu
+                ORDER BY {sortColumn} {sortDirection}
+                ";
 
             using (var conn = new SqlConnection(konekcija))
             {
@@ -1291,10 +1541,10 @@ ORDER BY {sortColumn} {sortDirection}
                     AddFilterParams(cmd, "Upotreba", Upotreba);
                     AddFilterParams(cmd, "Boja", Boja);
                     AddFilterParams(cmd, "Model", Model);
-
+                    var artikliMap = new Dictionary<string, ArtikalDTO>();
                     using (var reader = cmd.ExecuteReader())
                     {
-                        var artikliMap = new Dictionary<string, ArtikalDTO>();
+                        
 
                         while (reader.Read())
                         {
@@ -1335,13 +1585,37 @@ ORDER BY {sortColumn} {sortDirection}
                                 });
                             }
                         }
+                        
 
-                        return Ok(new
-                        {
-                            artikli = artikliMap.Values.ToList(),
-                            totalCount = totalCount  // Broj artikala, i dalje vraćamo ukupan broj artikala
-                        });
+
                     }
+                    //dohvati lokaciju po korisniku
+                    string proveraFinKarte = @"SELECT Lokacija FROM loginPodaci WHERE IdKorisnika = @idKorisnika";
+                    var rezul = new object();
+                    string lokacija = string.Empty;
+                    using (SqlCommand finKartaCMD = new SqlCommand(proveraFinKarte, conn))
+                    {
+                        finKartaCMD.Parameters.AddWithValue("@idPartnera", idPartnera);
+                        finKartaCMD.Parameters.AddWithValue("@idKorisnika", idKorisnika);
+                        rezul = finKartaCMD.ExecuteScalar();
+                        lokacija = DBNull.Value == rezul ? "" : (string)rezul;
+                    }
+
+                    List<string> asortiman = await _partnerServis.DajAsortiman(idPartnera, lokacija);
+                    foreach (var artikal in asortiman)
+                    {
+                        if (artikliMap.ContainsKey(artikal))
+                        {
+                            ArtikalDTO temp = new ArtikalDTO();
+                            artikliMap.TryGetValue(artikal, out temp);
+                            artikliMap2.Add(artikal, temp);
+                        }
+                    }
+                    return Ok(new
+                    {
+                        artikli = artikliMap2.Values.ToList(),
+                        totalCount = totalCount  // Broj artikala, i dalje vraćamo ukupan broj artikala
+                    });
                 }
             }
         }
@@ -1713,6 +1987,66 @@ ORDER BY {sortColumn} {sortDirection}
             //    }
             //}
             //return vrednost;
+        }
+
+        private async Task<List<ArtikalDTO>> DajArtikle(List<string> listaArtikala)
+        {
+            string konekcija = _configuration.GetConnectionString("DefaultConnection");
+            var artikli = new List<ArtikalDTO>();
+            using (var conn = new SqlConnection(konekcija))
+            {
+                conn.Open();
+                string query = $@"select a.idArtikla,a.Naziv,a.BarKod,a.JM,a.KategorijaId,a.KolZaIzdavanje, ask.Kolicina 
+                 from Artikal a LEFT JOIN ArtikalSkladiste ASk ON ASk.IdArtikla = A.IdArtikla where a.IdArtikla = @Artikal";
+                string upitAtributi = $@"select * from ArtikalAtribut where IdArtikla= @Artikal";
+
+                foreach (var artikalId in listaArtikala)
+                {
+                    using (var cmd = new SqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Artikal", artikalId);
+                        using (var reader = await cmd.ExecuteReaderAsync())
+                        {
+                            while (await reader.ReadAsync())
+                            {
+                                var artikal = new ArtikalDTO
+                                {
+                                    IdArtikla = reader["IdArtikla"].ToString(),
+                                    Naziv = reader["Naziv"].ToString(),
+                                    Barkod = reader["BarKod"].ToString(),
+                                    JM = reader["JM"].ToString(),
+                                    KategorijaId = reader["KategorijaId"].ToString(),
+                                    KolZaIzdavanje = reader["KolZaIzdavanje"] != DBNull.Value ? Convert.ToInt32(reader["KolZaIzdavanje"]) : 0,
+                                    Kolicina = reader["Kolicina"]?.ToString() ?? ""
+                                };
+                                artikli.Add(artikal);
+                            }
+                        }
+                    }
+
+                    using (var cmd = new SqlCommand(upitAtributi, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Artikal", artikalId);
+                        using (var reader = await cmd.ExecuteReaderAsync())
+                        {
+                            List<ArtikalAtributDTO> atributi = new List<ArtikalAtributDTO>();
+                            while (await reader.ReadAsync())
+                            {
+                                var atribut = new ArtikalAtributDTO
+                                {
+                                    IdArtikla = reader["IdArtikla"].ToString(),
+                                    ImeAtributa = reader["ImeAtributa"].ToString(),
+                                    Vrednost = reader["Vrednost"].ToString()
+                                };
+                                atributi.Add(atribut);
+                            }
+                            var artikal = artikli.FirstOrDefault(a => a.IdArtikla == artikalId);
+                            artikal.ArtikalAtributi = atributi;
+                        }
+                    }
+                }
+            }
+            return artikli;
         }
 
     }

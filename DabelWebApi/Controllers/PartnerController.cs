@@ -1,4 +1,4 @@
-﻿using DabelWebApi.DTO;
+﻿using DabelWebApi.Core.DTO;
 using DabelWebApi.Services;
 using Dapper;
 using DocumentFormat.OpenXml.Office.Word;
@@ -20,20 +20,17 @@ namespace DabelWebApi.Controllers
         private readonly IEmailSender _emailSender;
         private readonly IConfiguration _configuration;
         private readonly HttpClient _httpClient;
-
         public PartnerController(IConfiguration configuration, IEmailSender emailSender, HttpClient httpClient)
         {
             _configuration = configuration;
             _emailSender = emailSender ?? throw new ArgumentNullException(nameof(emailSender));
             _httpClient = httpClient;
         }
-
         string OcistiAtribut(string atribut)
         {
             string bezZagrada = Regex.Replace(atribut, @"\([^\)]*\)", "").Trim();
             return bezZagrada;
         }
-
         [HttpGet("DajPartnere")]
         public IActionResult DajPartnere([FromQuery] string? idPartnera = null, string? idKorisnika = null)
         {
@@ -56,7 +53,7 @@ namespace DabelWebApi.Controllers
                     Komercijalisti.IdProdavca, Komercijalisti.Naziv, 
                     Komercijalisti.Email as EmailKomercijaliste, Komercijalisti.Telefon as TelefonKomercijaliste,
                     Valute.valuta as ValutaNovca,
-                    Drzava.stopaPoreza
+                    Drzava.stopaPoreza, LoginPodaci.Lokacija
                     FROM Partner 
                     LEFT JOIN FinKarta ON Partner.IdPartnera = FinKarta.IdPartnera
                     LEFT JOIN PartnerDostave ON Partner.IdPartnera = PartnerDostave.IdPartnera
@@ -65,6 +62,7 @@ namespace DabelWebApi.Controllers
                     LEFT JOIN LoginPodaci on LoginPodaci.Partner = Partner.IdPartnera
                     LEFT JOIN Valute On Partner.Drzava = Valute.zemlja 
                     LEFT JOIN Drzava on Partner.Drzava = Drzava.Naziv
+                    
                 ";
                 if (!string.IsNullOrEmpty(idPartnera) || !string.IsNullOrEmpty(idKorisnika))
                 {
@@ -84,51 +82,39 @@ namespace DabelWebApi.Controllers
                         while (reader.Read())
                         {
                             string partnerId = reader["IdPartnera"] != DBNull.Value ? reader["IdPartnera"].ToString() : "0";
-
                             if (!partneriDict.ContainsKey(partnerId))
                             {
-                                var partner = new PartnerDTO
-                                {
-                                    IdPartnera = partnerId,
-                                    Ime = reader["Ime"] != DBNull.Value ? reader["Ime"].ToString() : "0",
-                                    Email = reader["EmailPartnera"] != DBNull.Value ? reader["EmailPartnera"].ToString() : "0",
-                                    Adresa = reader["AdresaPartnera"] != DBNull.Value ? reader["AdresaPartnera"].ToString() : "0",
-                                    Grad = reader["GradPartnera"] != DBNull.Value ? reader["GradPartnera"].ToString() : "0",
-                                    Delatnost = reader["Delatnost"] != DBNull.Value ? reader["Delatnost"].ToString() : "0",
-                                    Drzava = reader["DrzavaPartnera"] != DBNull.Value ? reader["DrzavaPartnera"].ToString() : "0",
-                                    ZIP = reader["ZIP"] != DBNull.Value ? reader["ZIP"].ToString() : "0",
-                                    PIB = reader["PIB"] != DBNull.Value ? reader["PIB"].ToString() : "0",
-                                    MaticniBroj = reader["MaticniBroj"] != DBNull.Value ? reader["MaticniBroj"].ToString() : "0",
-                                    Telefon = reader["TelefonPartnera"] != DBNull.Value ? reader["TelefonPartnera"].ToString() : "0",
-                                    Valuta = reader["valuta"] != DBNull.Value ? Convert.ToDouble(reader["valuta"]) : 0,
-                                    stopaPoreza = reader["stopaPoreza"] != DBNull.Value ? Convert.ToDouble(reader["stopaPoreza"]) : 0,
-
-                                    FinKarta = new FinKartaDTO
-                                    {
-                                        idPartnera = partnerId,
-                                        PristigloNaNaplatu = reader["PristigloNaNaplatu"] != DBNull.Value ? Convert.ToDouble(reader["PristigloNaNaplatu"]) : 0,
-                                        RaspolozivoStanje = reader["RaspolozivoStanje"] != DBNull.Value ? Convert.ToDouble(reader["RaspolozivoStanje"]) : 0,
-                                        DozvoljenoZaduzenje = reader["DozvoljenoZaduzenje"] != DBNull.Value ? Convert.ToDouble(reader["DozvoljenoZaduzenje"]) : 0,
-                                        TrenutnoZaduzenje = reader["TrenutnoZaduzenje"] != DBNull.Value ? Convert.ToDouble(reader["TrenutnoZaduzenje"]) : 0
-                                    },
-
-                                    PartnerRabat = new PartnerRabatDTO
-                                    {
-                                        IdPartnera = partnerId,
-                                        Rabat = reader["Rabat"] != DBNull.Value ? Convert.ToDouble(reader["Rabat"]) : 0
-                                    },
-                                    Komercijalisti = new KomercijalistaDTO
-                                    {
-                                        id = reader["IdProdavca"] != DBNull.Value ? reader["IdProdavca"].ToString() : "0",
-                                        naziv = reader["Naziv"] != DBNull.Value ? reader["Naziv"].ToString() : "0",
-                                        email = reader["EmailKomercijaliste"] != DBNull.Value ? reader["EmailKomercijaliste"].ToString() : "0",
-                                        telefon = reader["TelefonKomercijaliste"] != DBNull.Value ? reader["TelefonKomercijaliste"].ToString() : "0"
-                                    },
-                                    PartnerDostava = new List<PartnerDostaveDTO>(),
-                                    ValutaNovca = reader.GetString(reader.GetOrdinal("ValutaNovca"))
-                                    
-                                };
-
+                                var partner = new PartnerDTO();
+                                partner.IdPartnera = partnerId;
+                                partner.Ime = reader["Ime"] != DBNull.Value ? reader["Ime"].ToString() : "0";
+                                partner.Email = reader["EmailPartnera"] != DBNull.Value ? reader["EmailPartnera"].ToString() : "0";
+                                partner.Adresa = reader["AdresaPartnera"] != DBNull.Value ? reader["AdresaPartnera"].ToString() : "0";
+                                partner.Grad = reader["GradPartnera"] != DBNull.Value ? reader["GradPartnera"].ToString() : "0";
+                                partner.Delatnost = reader["Delatnost"] != DBNull.Value ? reader["Delatnost"].ToString() : "0";
+                                partner.Drzava = reader["DrzavaPartnera"] != DBNull.Value ? reader["DrzavaPartnera"].ToString() : "0";
+                                partner.ZIP = reader["ZIP"] != DBNull.Value ? reader["ZIP"].ToString() : "0";
+                                partner.PIB = reader["PIB"] != DBNull.Value ? reader["PIB"].ToString() : "0";
+                                partner.MaticniBroj = reader["MaticniBroj"] != DBNull.Value ? reader["MaticniBroj"].ToString() : "0";
+                                partner.Telefon = reader["TelefonPartnera"] != DBNull.Value ? reader["TelefonPartnera"].ToString() : "0";
+                                partner.Valuta = reader["valuta"] != DBNull.Value ? Convert.ToDouble(reader["valuta"]) : 0;
+                                partner.stopaPoreza = reader["stopaPoreza"] != DBNull.Value ? Convert.ToDouble(reader["stopaPoreza"]) : 0;
+                                partner.Lokacija = reader["Lokacija"] != DBNull.Value ? reader["Lokacija"].ToString() : "";
+                                partner.FinKarta = new FinKartaDTO();
+                                partner.FinKarta.idPartnera = partnerId;
+                                partner.FinKarta.PristigloNaNaplatu = reader["PristigloNaNaplatu"] != DBNull.Value ? Convert.ToDouble(reader["PristigloNaNaplatu"]) : 0;
+                                partner.FinKarta.RaspolozivoStanje = reader["RaspolozivoStanje"] != DBNull.Value ? Convert.ToDouble(reader["RaspolozivoStanje"]) : 0;
+                                partner.FinKarta.DozvoljenoZaduzenje = reader["DozvoljenoZaduzenje"] != DBNull.Value ? Convert.ToDouble(reader["DozvoljenoZaduzenje"]) : 0;
+                                partner.FinKarta.TrenutnoZaduzenje = reader["TrenutnoZaduzenje"] != DBNull.Value ? Convert.ToDouble(reader["TrenutnoZaduzenje"]) : 0;
+                                partner.PartnerRabat = new PartnerRabatDTO();
+                                partner.PartnerRabat.IdPartnera = partnerId;
+                                partner.PartnerRabat.Rabat = reader["Rabat"] != DBNull.Value ? Convert.ToDouble(reader["Rabat"]) : 0;
+                                partner.Komercijalisti = new KomercijalistaDTO();
+                                partner.Komercijalisti.id = reader["IdProdavca"] != DBNull.Value ? reader["IdProdavca"].ToString() : "0";
+                                partner.Komercijalisti.naziv = reader["Naziv"] != DBNull.Value ? reader["Naziv"].ToString() : "0";
+                                partner.Komercijalisti.email = reader["EmailKomercijaliste"] != DBNull.Value ? reader["EmailKomercijaliste"].ToString() : "0";
+                                partner.Komercijalisti.telefon = reader["TelefonKomercijaliste"] != DBNull.Value ? reader["TelefonKomercijaliste"].ToString() : "0";
+                                partner.PartnerDostava = new List<PartnerDostaveDTO>();
+                                partner.ValutaNovca = reader.GetString(reader.GetOrdinal("ValutaNovca"));
                                 partneriDict.Add(partnerId, partner);
                             }
 
@@ -795,8 +781,8 @@ namespace DabelWebApi.Controllers
 
                     // Upisivanje u loginPodatke
 
-                    string upisiLoginPodatke = @"INSERT INTO LoginPodaci (IdKorisnika, KorisnickoIme, Lozinka, isVerifikovan, Partner) 
-                                           VALUES (@IdKorisnika, @KorisnickoIme, @Lozinka, 0, @Partner)"; // isVerifikovan 0 jer podkorisnik mora da verifikuje nalog
+                    string upisiLoginPodatke = @"INSERT INTO LoginPodaci (IdKorisnika, KorisnickoIme, Lozinka, isVerifikovan, Partner,Lokacija) 
+                                           VALUES (@IdKorisnika, @KorisnickoIme, @Lozinka, 0, @Partner, @Lokacija)"; // isVerifikovan 0 jer podkorisnik mora da verifikuje nalog
 
                     using (var loginCmd = new SqlCommand(upisiLoginPodatke, conn))
                     {
@@ -804,6 +790,7 @@ namespace DabelWebApi.Controllers
                         loginCmd.Parameters.AddWithValue("@KorisnickoIme", kreirajKorisnika.KorisnickoIme);
                         loginCmd.Parameters.AddWithValue("@Lozinka", "null"); // lozinka se postavlja nakon verifikacije putem email-a
                         loginCmd.Parameters.AddWithValue("@Partner", kreirajKorisnika.Partner);
+                        loginCmd.Parameters.AddWithValue("@Lokacija", kreirajKorisnika.Lokacija);
                         await loginCmd.ExecuteNonQueryAsync();
                     }
 
@@ -864,7 +851,6 @@ namespace DabelWebApi.Controllers
 
                     string query = @"UPDATE PartnerKorisnici SET Telefon = @Telefon, Email = @Email WHERE KorisnickoIme = @KorisnickoIme";
 
-                    string loginQuery = @"UPDATE LoginPodaci SET Lozinka = @Lozinka WHERE KorisnickoIme = @KorisnickoIme";
 
                     // Ako lozinka nije prazna, dodajemo je u upit
                     if (!string.IsNullOrEmpty(korisnikDTO.Lozinka))
@@ -884,11 +870,28 @@ namespace DabelWebApi.Controllers
                         }
 
                         var result = await cmd.ExecuteNonQueryAsync();
+                        // azuriramo i lokaciju na loginpodaci
+                        string loginLokacija = @"UPDATE LoginPodaci SET Lokacija = @Lokacija WHERE KorisnickoIme = @KorisnickoIme";
+
+                        using (var loginCmd = new SqlCommand(loginLokacija, conn))
+                        {
+                            loginCmd.Parameters.AddWithValue("@KorisnickoIme", korisnikDTO.KorisnickoIme);
+                            loginCmd.Parameters.AddWithValue("@Lokacija", korisnikDTO.Lokacija);
+
+                            var loginResult = await loginCmd.ExecuteNonQueryAsync();
+                            if (loginResult == 0)
+                            {
+                                return NotFound(new { message = "Login podaci nisu pronađeni" });
+                            }
+                        }
+
 
                         if (result > 0)
                         {
                             if (!string.IsNullOrEmpty(korisnikDTO.Lozinka))
                             {
+                                string loginQuery = @"UPDATE LoginPodaci SET Lozinka = @Lozinka WHERE KorisnickoIme = @KorisnickoIme";
+
                                 using (var loginCmd = new SqlCommand(loginQuery, conn))
                                 {
                                     loginCmd.Parameters.AddWithValue("@KorisnickoIme", korisnikDTO.KorisnickoIme);
@@ -985,7 +988,9 @@ namespace DabelWebApi.Controllers
             using (var conn = new SqlConnection(konekcija))
             {
                 conn.Open();
-                string query = @"SELECT * FROM PartnerKorisnici WHERE Partner = @Partner";
+                string query = @"SELECT p.IdKorisnika,p.Email,p.Telefon,p.Partner,p.KorisnickoIme,l.Lokacija 
+                FROM PartnerKorisnici p left join loginpodaci l on  p.idKorisnika = l.idKorisnika 
+                WHERE p.Partner = @Partner";
             
                 using(var cmd = new SqlCommand(query, conn))
                 {
@@ -995,13 +1000,15 @@ namespace DabelWebApi.Controllers
                         var korisnici = new List<KreirajKorisnikaDTO>();
                         while (reader.Read())
                         {
+                            string lokacija = reader.IsDBNull(reader.GetOrdinal("Lokacija")) ? "" : reader.GetString(reader.GetOrdinal("Lokacija"));
                             var korisnik = new KreirajKorisnikaDTO
                             {
                                 IdKorisnika = reader.GetString(reader.GetOrdinal("IdKorisnika")),
                                 Email = reader.GetString(reader.GetOrdinal("Email")),
                                 Telefon = reader.GetString(reader.GetOrdinal("Telefon")),
                                 Partner = reader.GetString(reader.GetOrdinal("Partner")),
-                                KorisnickoIme = reader.GetString(reader.GetOrdinal("KorisnickoIme"))
+                                KorisnickoIme = reader.GetString(reader.GetOrdinal("KorisnickoIme")),
+                                Lokacija = lokacija
                             };
                             korisnici.Add(korisnik);
                         }

@@ -16,6 +16,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddHttpClient();
 builder.Services.AddControllers();
 builder.Services.AddScoped<ICeneServis,CeneServis>();
+builder.Services.AddScoped<IPartnerServis,PartnerServis>();
 builder.Services.AddScoped<PosaljiNarudzbenicu>();
 
 
@@ -95,8 +96,11 @@ builder.Services.AddCors(options =>
     {
         builder
             .WithOrigins("http://localhost:3000")
+            .WithOrigins("http://localhost:3002")
             .WithOrigins("http://10.0.2.81:3000")
+            .WithOrigins("http://10.0.2.81:3002")
             .WithOrigins("http://94.230.179.194:3001")
+            .WithOrigins("http://94.230.179.194:3002")
             .AllowAnyHeader()
             .AllowAnyMethod()
             .AllowCredentials();

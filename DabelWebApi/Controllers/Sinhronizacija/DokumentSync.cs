@@ -1,4 +1,4 @@
-﻿using DabelWebApi.DTO.SyncDTO;
+﻿using DabelWebApi.Core.DTO.SyncDTO;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Data.SqlClient;
 using System.Net.Http.Headers;

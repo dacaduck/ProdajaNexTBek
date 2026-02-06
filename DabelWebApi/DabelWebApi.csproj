@@ -28,7 +28,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Sync\" />
     <Folder Include="wwwroot\katalozi\" />
   </ItemGroup>
 
