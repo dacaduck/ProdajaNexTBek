@@ -4,6 +4,6 @@
     {
         public string IdArtikla { get; set; } = string.Empty;
         public double Cena { get; set; }
-        public int Kolicina { get; set; }
+        public double Kolicina { get; set; }
     }
 }

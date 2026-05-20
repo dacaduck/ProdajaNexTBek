@@ -43,7 +43,6 @@ namespace DabelWebApi.Controllers
             }
             string konekcija = _configuration.GetConnectionString("DefaultConnection");
 
-
             using (SqlConnection conn = new SqlConnection(konekcija))
             {
                 conn.Open();
@@ -69,72 +68,38 @@ namespace DabelWebApi.Controllers
                     }
                 }
 
-                // Vadimo cenu iz baze
-                var stavkeDokumentaMap = dokument.StavkeDokumenata.ToDictionary(stavka => stavka.IdArtikla, stavka => stavka);
 
-                string artIn = "";
-                List<string> artikli = new List<string>();
-                foreach (var artikal in dokument.StavkeDokumenata)
-                {
-                    artIn += $"'{artikal.IdArtikla}',";
-                }
-                artIn = artIn.TrimEnd(',');
-
-                List<string> rezultat = new List<string>();
-
-                string proveriAsortiman = @"select distinct * from PartnerAsortiman where artikal in (%S) and Partner = @Partner";
-                string dajAkciju = @"SELECT distinct IdArtikla,Cena from Akcije where Akcije.partner = @Partner and IdArtikla in (%S)";
-                string dajRegularnuCenu = @"SELECT distinct IdArtikla,Cena from ArtikalCena where IdArtikla in (@Artikli)";
                 List<StavkaDTO> osnovneCene = new List<StavkaDTO>();
                 List<StavkaDTO> akcijskeCene = new List<StavkaDTO>();
-
-                using (SqlCommand cmdGetAkciju = conn.CreateCommand())
-                {
-                    cmdGetAkciju.CommandText = dajAkciju.Replace("%S", artIn);
-                    cmdGetAkciju.Parameters.AddWithValue("@Partner", dokument.IdPartnera);
-                    using (SqlDataReader reader = cmdGetAkciju.ExecuteReader())
-                    {
-                        while (reader.Read())
-                        {
-                            StavkaDTO stavka = new StavkaDTO
-                            {
-                                IdArtikla = reader.GetString(reader.GetOrdinal("IdArtikla")),
-                                Cena = reader.GetDouble(reader.GetOrdinal("Cena"))
-                            };
-                            string idArtikla = reader.GetString(reader.GetOrdinal("IdArtikla"));
-                            akcijskeCene.Add(stavka);
-                        }
-                    }
-                }
-
-
-                using (SqlCommand cmdGetCena = conn.CreateCommand())
-                {
-                    cmdGetCena.CommandText = dajRegularnuCenu.Replace("@Artikli", artIn);
-
-                    using (SqlDataReader reader = cmdGetCena.ExecuteReader())
-                    {
-                        while (reader.Read())
-                        {
-                            StavkaDTO stavka = new StavkaDTO
-                            {
-                                IdArtikla = reader.GetString(reader.GetOrdinal("IdArtikla")),
-                                Cena = reader.GetDouble(reader.GetOrdinal("Cena"))
-                            };
-                            string idArtikla = reader.GetString(reader.GetOrdinal("IdArtikla"));
-                            osnovneCene.Add(stavka);
-                        }
-                    }
-                }
-
-                //List<StavkaDTO> osnovneCene = new List<StavkaDTO>();
-                //List<StavkaDTO> akcijskeCene = new List<StavkaDTO>();
                 //ovde upadamo
                 List<string> listaArtikala = new List<string>();
                 foreach (var e in dokument.StavkeDokumenata) { 
                     listaArtikala.Add(e.IdArtikla);
                 }
                 List<Cena> cene = await _ceneServis.DajCenuAsync(dokument.IdPartnera, listaArtikala);
+
+                foreach(var c in cene)
+                {
+                    if(c.OsnovnaCena != null)
+                    {
+                        StavkaDTO stavka = new StavkaDTO
+                        {
+                            IdArtikla = c.idArtikla,
+                            Cena = c.OsnovnaCena
+                        };
+                        osnovneCene.Add(stavka);
+                    }
+                    if(c.AkcijskaCena != null)
+                    {
+                        StavkaDTO stavka = new StavkaDTO
+                        {
+                            IdArtikla = c.idArtikla,
+                            Cena = c.AkcijskaCena,
+                            Kolicina = c.Kolicina
+                        };
+                        akcijskeCene.Add(stavka);
+                    }
+                }
                 foreach (var oCena in osnovneCene) { 
                     foreach (var c in cene)
                     {
@@ -225,6 +190,7 @@ namespace DabelWebApi.Controllers
                     cmd.Parameters.AddWithValue("@Valuta", dokument.Valuta);
                     brojDokumenta = (int)cmd.ExecuteScalar();
                 }
+
 
                 // Izvuci rabat partnera
                 int rabatPartnera = 0;
@@ -342,7 +308,8 @@ namespace DabelWebApi.Controllers
                 {
                     string updateFinKartaQuery = @"
                             UPDATE FinKarta
-                            SET TrenutnoZaduzenje = ISNULL(TrenutnoZaduzenje, 0) + @UkupnoTrenutnoZaduzenje
+                            SET TrenutnoZaduzenje = ISNULL(TrenutnoZaduzenje, 0) + @UkupnoTrenutnoZaduzenje,
+                            RaspolozivoStanje = ISNULL(RaspolozivoStanje, 0) - @UkupnoTrenutnoZaduzenje
                             WHERE IdPartnera = @IdPartnera;";
 
                     using (SqlCommand updateFinCmd = new SqlCommand(updateFinKartaQuery, conn))

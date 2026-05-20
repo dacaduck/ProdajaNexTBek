@@ -101,6 +101,7 @@ builder.Services.AddCors(options =>
             .WithOrigins("http://10.0.2.81:3002")
             .WithOrigins("http://94.230.179.194:3001")
             .WithOrigins("http://94.230.179.194:3002")
+            .WithOrigins("https://prodaja.dabel.rs")
             .AllowAnyHeader()
             .AllowAnyMethod()
             .AllowCredentials();
@@ -132,5 +133,6 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+
 
 app.Run();
